@@ -1,17 +1,5 @@
 # Client Query Management System (Streamlit Demo)
 
-A clean, readable demo that lets clients submit queries and support teams manage them. Comes with:
-- ✅ Login/registration (username + password hashing)
-- ✅ Client submission form
-- ✅ Support dashboard (filter, search, close queries)
-- ✅ Basic metrics (open/closed totals, avg resolution hours, top headings)
-- ✅ Preloaded demo data from `data/synthetic_client_queries.csv`
-- ✅ SQLite by default for zero setup
-
-> **Note:** This demo uses SQLite to make it easy to run anywhere. If you need MySQL, the schema is compatible—swap the persistence layer as needed.
-
----
-
 ## Quickstart
 
 ```bash
@@ -86,7 +74,3 @@ The rest of the app (Streamlit UI) remains the same.
 
 ---
 
-## Notes
-
-- Passwords are hashed using SHA-256 for demo purposes (consider stronger schemes like bcrypt/argon2 in production).
-- The app keeps things intentionally simple and readable.
